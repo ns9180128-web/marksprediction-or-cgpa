@@ -1,0 +1,95 @@
+{
+  "dataset_rows": 3000,
+  "train_rows": 2400,
+  "test_rows": 600,
+  "selected_cgpa_model": "Ridge Regression",
+  "residual_std": 0.2482,
+  "regression_benchmarks": [
+    {
+      "model": "Ridge Regression",
+      "rmse": 0.2492,
+      "mae": 0.1984,
+      "r2": 0.9315
+    },
+    {
+      "model": "Random Forest Regressor",
+      "rmse": 0.2794,
+      "mae": 0.2208,
+      "r2": 0.9138
+    },
+    {
+      "model": "Gradient Boosting Regressor",
+      "rmse": 0.2668,
+      "mae": 0.2113,
+      "r2": 0.9215
+    }
+  ],
+  "tier_classifier": {
+    "model": "Random Forest Classifier",
+    "accuracy": 0.8917,
+    "weighted_f1": 0.8919,
+    "classes": [
+      "Tier 1 (Premier)",
+      "Tier 2 (Top State & Private)",
+      "Tier 3 (Regional & General)"
+    ]
+  },
+  "feature_importances": [
+    {
+      "feature": "entrance_percentile",
+      "importance_pct": 12.07
+    },
+    {
+      "feature": "study_hours_per_week",
+      "importance_pct": 11.33
+    },
+    {
+      "feature": "attendance_pct",
+      "importance_pct": 8.13
+    },
+    {
+      "feature": "stream_Arts & Humanities",
+      "importance_pct": 7.52
+    },
+    {
+      "feature": "stream_Data Science & Math",
+      "importance_pct": 7.17
+    },
+    {
+      "feature": "stream_Engineering & CS",
+      "importance_pct": 6.25
+    },
+    {
+      "feature": "stream_Commerce & Management",
+      "importance_pct": 5.9
+    },
+    {
+      "feature": "tenth_pct",
+      "importance_pct": 5.33
+    },
+    {
+      "feature": "extracurricular_score",
+      "importance_pct": 5.25
+    },
+    {
+      "feature": "core_stem_avg",
+      "importance_pct": 5.14
+    }
+  ],
+  "feature_means": {
+    "tenth_pct": 75.56,
+    "math_marks": 72.66,
+    "science_marks": 73.83,
+    "elective_marks": 74.99,
+    "english_marks": 77.0,
+    "cs_marks": 75.91,
+    "entrance_percentile": 60.96,
+    "study_hours_per_week": 18.15,
+    "attendance_pct": 81.88,
+    "extracurricular_score": 5.75,
+    "twelfth_pct": 74.88,
+    "core_stem_avg": 74.13,
+    "board_consistency": -0.68
+  },
+  "data_note": "Trained on synthetic benchmark student records for academic planning and demonstration."
+}
